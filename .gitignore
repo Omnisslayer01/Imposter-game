@@ -1,0 +1,49 @@
+# Environment & Secrets (Never commit these)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Dependencies & Packages
+node_modules/
+venv/
+.venv/
+env/
+vendor/
+
+# Build & Compiled Outputs
+dist/
+build/
+out/
+target/
+*.pyc
+__pycache__/
+*.class
+*.o
+*.exe
+
+# Logs & Databases
+*.log
+npm-debug.log*
+yarn-debug.log*
+*.sqlite
+*.sqlite3
+*.db
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Code Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary & Cache Files
+*.tmp
+*.temp
+.cache/
